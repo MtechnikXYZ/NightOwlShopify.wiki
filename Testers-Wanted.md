@@ -29,3 +29,5 @@ Here is a list of Rules & Attributes I REQUIRE in a tester:
 
 ### Please Note ### 
 > Filling out this application is a reflection on you, your work, your ethics, your business sense, your professionalism, etc. By filling out this application completely & thoroughly will reflect highly on whether your application is accepted. Please, by all means, contact me if you have any questions.  
+
+https://goo.gl/forms/RA1uFrUYSKZpDrQT2
