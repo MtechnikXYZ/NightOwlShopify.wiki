@@ -8,7 +8,12 @@ I have been crocheting for a very long time, but I am still & will always be lea
 If you would like to be considered as a Pattern Tester for me, you MUST read everything below & fill out the Form COMPLETELY in order to apply.
 
 
-FIRST & FOREMOST - I DO NOT ALLOW OR CONDONE PATTERN STEALING, SHARING, THIEVERY, PIRACY, COPYRIGHT INFRINGEMENT OR ANY OTHER SORT OF ILLEGAL ACTIVITY IN OR ASSOCIATED WITH MY BUSINESS. DO NOT ATTEMPT TO APPLY IF YOU ARE INVOLVED IN ANY OF THE SORT.
+> **FIRST & FOREMOST - I DO NOT ALLOW OR CONDONE PATTERN STEALING, SHARING, THIEVERY, PIRACY, COPYRIGHT INFRINGEMENT OR ANY OTHER SORT OF ILLEGAL ACTIVITY IN OR ASSOCIATED WITH MY BUSINESS. DO NOT ATTEMPT TO APPLY IF YOU ARE INVOLVED IN ANY OF THE SORT.** 
+
+
+***
+ 
+
 Here is a list of Rules & Attributes I REQUIRE in a tester:
 - Must have crochet experience - all levels are welcome, but experienced is prefered
 - Must be able to read a crochet pattern
@@ -22,4 +27,5 @@ Here is a list of Rules & Attributes I REQUIRE in a tester:
 - Must finish test by the deadline given - this is a NON-NEGOTIABLE rule - NO EXCEPTIONS - you will be removed from my group if you fail to finish a test
 
 
-*** Please Note - Filling out this application is a reflection on you, your work, your ethics, your business sense, your professionalism, etc. By filling out this application completely & thoroughly will reflect highly on whether your application is accepted. Please, by all means, contact me if you have any questions. ***
+### Please Note ### 
+> Filling out this application is a reflection on you, your work, your ethics, your business sense, your professionalism, etc. By filling out this application completely & thoroughly will reflect highly on whether your application is accepted. Please, by all means, contact me if you have any questions.  
